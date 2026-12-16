@@ -11,6 +11,7 @@
       <h2>Hi, I'm Mujtaba Ali Khan 👋</h2>
       <p><strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web &amp; App Development Trainee</strong></p>
       <p><em>Turning ideas into working projects, with AI as part of my toolkit.</em></p>
+      <p>Grade 10, Science · M.E. Education Foundation<br/>Modern Web and App Development at SMIT with Sir Jaffer Aman</p>
       <p>
         <a href="https://www.github.com/mujtabakhanpro"><img src="https://img.shields.io/badge/GitHub-mujtabakhanpro-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
         <a href="https://www.linkedin.com/in/mujtabakhanpro"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
@@ -18,14 +19,6 @@
     </td>
   </tr>
 </table>
-
----
-
-### 🚀 About Me
-
-- 🎓 **Education:** 10th-grade student at **M.E. Education Foundation** (Science, in progress)
-- 💻 **Training:** Modern Web and App Development trainee at **Saylani Mass IT Training (SMIT)**, learning with **Sir Jaffer Aman**
-- ⚡ **Philosophy:** I’m an **AI-native builder in the making**, exploring **Vibe Coding**—using clear ideas, thoughtful prompts, and AI tools to build and improve apps faster while growing my foundations in web development.
 
 ---
 
@@ -51,8 +44,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="175em" src="https://shion.dev" />
-  <img height="175em" src="https://shion.dev" />
+  <img height="175em" src="https://github-readme-stats.shion.dev/api?username=mujtabakhanpro&amp;theme=default&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true" alt="Mujtaba Ali Khan's GitHub stats" />
+  <img height="175em" src="https://streak-stats.demolab.com/?user=mujtabakhanpro&amp;theme=default&amp;hide_border=false" alt="GitHub streak stats" />
   <br/>
-  <img src="https://demolab.com" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mujtabakhanpro&amp;theme=default&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="Most used programming languages" />
 </div>
