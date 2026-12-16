@@ -1,5 +1,14 @@
 # 💫 About Me:
-👋 Hi, I'm Mujtaba Ali Khan (@mujtabakhanpro)<br>I'm a dedicated 10th-grade student and an aspiring Full Stack Developer. I am currently mastering the MERN Stack (Modern Web and App Development) at Saylani Mass IT Training (SMIT).<br><br>🚀 My Journey<br>🎓 Education: 10th Class Student<br>💻 Learning at: Saylani MIT (SMIT)<br>🎯 Goal: To build scalable web and mobile applications that solve real-world problems.
+👋 Hi, I'm Mujtaba Ali Khan (@mujtabakhanpro), a Grade 10 student and beginner web developer. I'm learning modern web and app development at SMIT and building my skills one step at a time.
+
+## 🎓 Education:
+- **M.E. Education Foundation** — Grade 10 (In Progress), Group: Science
+- **SMIT (Saylani Mass IT Training)** — Modern Web and App Development with Sir Jaffer Aman (In Progress)
+
+## 💻 Tech Stack (Currently Learning):
+<img src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML logo" width="40" height="40" />
+<img src="https://img.icons8.com/color/48/css3.png" alt="CSS logo" width="40" height="40" />
+<img src="https://img.icons8.com/color/48/javascript--v1.png" alt="JavaScript logo" width="40" height="40" />
 
 
 ## 🌐 Socials:
