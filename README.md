@@ -1,26 +1,23 @@
 <div align="center">
-
-  <!-- Animated Typing Header with Custom Font (Fira Code) -->
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web & App Development Trainee</strong><br/>
-    <em>Turning ideas into working projects, with AI as part of my toolkit.</em>
-  </p>
-
-  <!-- Social Links -->
-  <p>
-    <a href="https://www.github.com/mujtabakhanpro">
-      <img src="https://shields.io" alt="GitHub" />
-    </a>
-    <a href="https://www.linkedin.com/in/mujtabakhanpro">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-  </p>
-
+  <img src="./banner.jpg" alt="Mujtaba Ali Khan — AI-Native Builder and Full-Stack Web and App Development Trainee" width="100%" />
 </div>
+
+<table>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <img src="./mujtaba.jpg" alt="Mujtaba Ali Khan profile photo" width="180" />
+    </td>
+    <td valign="middle">
+      <h2>Hi, I'm Mujtaba Ali Khan 👋</h2>
+      <p><strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web &amp; App Development Trainee</strong></p>
+      <p><em>Turning ideas into working projects, with AI as part of my toolkit.</em></p>
+      <p>
+        <a href="https://www.github.com/mujtabakhanpro"><img src="https://img.shields.io/badge/GitHub-mujtabakhanpro-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
+        <a href="https://www.linkedin.com/in/mujtabakhanpro"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
