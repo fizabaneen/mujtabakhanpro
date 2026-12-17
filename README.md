@@ -2,16 +2,16 @@
   <img src="./banner.jpg" alt="Mujtaba Ali Khan — AI-Native Builder and Full-Stack Web and App Development Trainee" width="100%" />
 </div>
 
-<table width="100%" border="1" bordercolor="#10B981" bgcolor="#0B0F14" style="width: 100% !important; min-width: 100% !important; table-layout: fixed;">
+<table width="100%" style="display: table; width: 100%;" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="8" cellspacing="0">
   <tr>
-    <td width="1200" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">
+    <td width="100%" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">
       <h2>Hi, I'm Mujtaba Ali Khan 👋</h2>
       <p><strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web &amp; App Development Trainee</strong></p>
       <p><em>Turning ideas into working projects, with AI as part of my toolkit.</em></p>
       <p>Grade 10, Science · M.E. Education Foundation<br/>Modern Web and App Development at SMIT with Sir Jaffer Aman</p>
       <p>
-        <a href="https://www.github.com/mujtabakhanpro" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
-        <a href="https://www.linkedin.com/in/mujtabakhanpro" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
+        <a href="https://www.github.com/mujtabakhanpro" target="_blank"><img src="https://img.shields.io/badge/GitHub-0B0F14?style=for-the-badge&amp;logo=github&amp;logoColor=8B5CF6" alt="GitHub profile" /></a>
+        <a href="https://www.linkedin.com/in/mujtabakhanpro" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&amp;logo=linkedin&amp;logoColor=76B900" alt="LinkedIn profile" /></a>
       </p>
     </td>
   </tr>
@@ -19,22 +19,33 @@
 
 <h3 align="left">🧰 What I'm Exploring</h3>
 
-<table width="100%" border="1" bordercolor="#10B981" bgcolor="#0B0F14" style="width: 100% !important; min-width: 100% !important; table-layout: fixed;">
+<table width="100%" style="display: table; width: 100%;" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="8" cellspacing="0">
   <tr>
-    <th width="420" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">Focus Area</th>
-    <th width="780" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">Tools &amp; Technologies</th>
+    <th width="35%" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">Focus Area</th>
+    <th width="65%" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">Tools &amp; Technologies</th>
   </tr>
   <tr>
     <td bgcolor="#0B0F14" bordercolor="#1E293B"><strong>AI &amp; Coding Copilots</strong></td>
-    <td bgcolor="#0B0F14" bordercolor="#1E293B"><img src="https://img.shields.io/badge/ChatGPT-111111?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" /></td>
+    <td bgcolor="#0B0F14" bordercolor="#1E293B"><img src="https://img.shields.io/badge/ChatGPT-0B0F14?style=flat-square&amp;logo=openai&amp;logoColor=8B5CF6" alt="ChatGPT" />&nbsp; <img src="https://img.shields.io/badge/Google%20Gemini-0B0F14?style=flat-square&amp;logo=googlegemini&amp;logoColor=76B900" alt="Google Gemini" />&nbsp; <img src="https://img.shields.io/badge/Claude-0B0F14?style=flat-square&amp;logo=anthropic&amp;logoColor=8B5CF6" alt="Claude" />&nbsp; <img src="https://img.shields.io/badge/GitHub%20Copilot-0B0F14?style=flat-square&amp;logo=githubcopilot&amp;logoColor=76B900" alt="GitHub Copilot" /></td>
   </tr>
   <tr>
     <td bgcolor="#0B0F14" bordercolor="#1E293B"><strong>Agents &amp; Automation</strong></td>
-    <td bgcolor="#0B0F14" bordercolor="#1E293B"><img src="https://img.shields.io/badge/OpenClaw-333333?style=flat-square" alt="OpenClaw" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/AI%20Agents-365E9D?style=flat-square" alt="AI Agents" /></td>
+    <td bgcolor="#0B0F14" bordercolor="#1E293B"><img src="https://img.shields.io/badge/OpenClaw-0B0F14?style=flat-square&amp;logoColor=8B5CF6" alt="OpenClaw" />&nbsp; <img src="https://img.shields.io/badge/n8n-0B0F14?style=flat-square&amp;logo=n8n&amp;logoColor=76B900" alt="n8n" />&nbsp; <img src="https://img.shields.io/badge/AI%20Agents-0B0F14?style=flat-square&amp;logoColor=8B5CF6" alt="AI Agents" /></td>
   </tr>
   <tr>
     <td bgcolor="#0B0F14" bordercolor="#1E293B"><strong>Web Development (SMIT)</strong></td>
-    <td bgcolor="#0B0F14" bordercolor="#1E293B"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /><br/><br/><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/SweetAlert2-7066E0?style=flat-square" alt="SweetAlert2" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /><br/><br/><img src="https://img.shields.io/badge/Express-444444?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /></td>
+    <td bgcolor="#0B0F14" bordercolor="#1E293B">
+      <img src="https://img.shields.io/badge/HTML5-0B0F14?style=flat-square&amp;logo=html5&amp;logoColor=76B900" alt="HTML5" />&nbsp;
+      <img src="https://img.shields.io/badge/CSS3-0B0F14?style=flat-square&amp;logo=css3&amp;logoColor=8B5CF6" alt="CSS3" />&nbsp;
+      <img src="https://img.shields.io/badge/JavaScript-0B0F14?style=flat-square&amp;logo=javascript&amp;logoColor=76B900" alt="JavaScript" />&nbsp;
+      <img src="https://img.shields.io/badge/TypeScript-0B0F14?style=flat-square&amp;logo=typescript&amp;logoColor=8B5CF6" alt="TypeScript" /><br/>
+      <img src="https://img.shields.io/badge/React-0B0F14?style=flat-square&amp;logo=react&amp;logoColor=76B900" alt="React" />&nbsp;
+      <img src="https://img.shields.io/badge/Bootstrap-0B0F14?style=flat-square&amp;logo=bootstrap&amp;logoColor=8B5CF6" alt="Bootstrap" />&nbsp;
+      <img src="https://img.shields.io/badge/SweetAlert2-0B0F14?style=flat-square&amp;logoColor=76B900" alt="SweetAlert2" />&nbsp;
+      <img src="https://img.shields.io/badge/MongoDB-0B0F14?style=flat-square&amp;logo=mongodb&amp;logoColor=8B5CF6" alt="MongoDB" /><br/>
+      <img src="https://img.shields.io/badge/Express-0B0F14?style=flat-square&amp;logo=express&amp;logoColor=76B900" alt="Express" />&nbsp;
+      <img src="https://img.shields.io/badge/Node.js-0B0F14?style=flat-square&amp;logo=nodedotjs&amp;logoColor=8B5CF6" alt="Node.js" />
+    </td>
   </tr>
 </table>
 
@@ -49,23 +60,19 @@
 
 ---
 
-<!-- ### 🚀 GitHub Stats & Streak -->
+### 🚀 GitHub Stats & Streak
 
 <div align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=mujtabakhanpro&amp;theme=radical&amp;hide_border=false&amp;card_width=1120&amp;background=0B0F14&amp;border=10B981&amp;stroke=8B5CF6&amp;ring=8B5CF6&amp;fire=FDE047&amp;currStreakNum=FDE047&amp;sideNums=FDE047&amp;currStreakLabel=FDE047&amp;sideLabels=FDE047&amp;dates=FFFFFF" alt="GitHub Streak" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=mujtabakhanpro&amp;hide_border=false&amp;card_width=896&amp;background=0B0F14&amp;border=1E293B&amp;stroke=1E293B&amp;ring=8B5CF6&amp;fire=76B900&amp;currStreakNum=10B981&amp;sideNums=E2E8F0&amp;currStreakLabel=8B5CF6&amp;sideLabels=E2E8F0&amp;dates=E2E8F0" alt="GitHub Streak" />
 </div>
 
-<br/>
-
-<table width="1200" border="1" bordercolor="#10B981" bgcolor="#0B0F14" cellpadding="0" cellspacing="12">
+<table width="100%" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="0" cellspacing="12">
   <tr>
-    <td width="540" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#8B5CF6">
-      <img src="https://github-readme-stats.vercel.app/api?username=mujtabakhanpro&amp;theme=radical&amp;bg_color=0B0F14&amp;title_color=8B5CF6&amp;text_color=10B981&amp;icon_color=76B900&amp;border_color=8B5CF6&amp;ring_color=8B5CF6&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;card_width=540" alt="Mujtaba Ali Khan's GitHub stats" />
+    <td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=mujtabakhanpro&amp;show_icons=true&amp;bg_color=0B0F14&amp;border_color=1E293B&amp;title_color=8B5CF6&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=8B5CF6&amp;hide_border=true&amp;count_private=true&amp;card_width=430" alt="Mujtaba Ali Khan's GitHub stats" />
     </td>
-    <td width="540" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#8B5CF6">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mujtabakhanpro&amp;theme=radical&amp;bg_color=0B0F14&amp;title_color=FDE047&amp;text_color=FDE047&amp;icon_color=76B900&amp;border_color=8B5CF6&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact&amp;card_width=540" alt="Most used programming languages" />
+    <td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mujtabakhanpro&amp;layout=compact&amp;bg_color=0B0F14&amp;border_color=1E293B&amp;title_color=8B5CF6&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Most used programming languages" />
     </td>
   </tr>
 </table>
-
-<br/>
