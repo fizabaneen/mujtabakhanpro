@@ -5,6 +5,10 @@
 <table width="100%" border="1" bordercolor="#334155" bgcolor="#0B0F14" style="width: 100% !important; min-width: 100% !important; table-layout: fixed;">
   <tr>
     <td width="1200" align="left" bgcolor="#0B0F14" bordercolor="#334155">
+    <td width="320" align="center" valign="middle">
+      <img src="./mujtaba.jpg" alt="Mujtaba Ali Khan profile photo" width="800" />
+    </td>
+    <td valign="middle">
       <h2>Hi, I'm Mujtaba Ali Khan 👋</h2>
       <p><strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web &amp; App Development Trainee</strong></p>
       <p><em>Turning ideas into working projects, with AI as part of my toolkit.</em></p>
