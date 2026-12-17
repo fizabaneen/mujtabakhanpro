@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td width="220" align="center" valign="middle">
+    <td width="320" align="center" valign="middle">
       <img src="./mujtaba.jpg" alt="Mujtaba Ali Khan profile photo" width="800" />
     </td>
     <td valign="middle">
